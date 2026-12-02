@@ -1,0 +1,11 @@
+num = int(input())
+num_2 = float(input())
+num_3 = input()
+num_4 = int(input())
+num_5 = float(input())
+
+print(num)
+print(num_2)
+print(num_3)
+print(num_4)
+print(num_5)
