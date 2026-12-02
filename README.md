@@ -2,76 +2,56 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=3776AB&center=true&vCenter=true&width=650&lines=Welcome+to+my+Python+Journey!;Learning+Python+Step+by+Step;Building+Logic+%26+Problem+Solving;Preparing+for+Placements+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=3776AB&center=true&vCenter=true&width=650&lines=Python+Placement+Preparation;Learning+%7C+Practicing+%7C+Improving;One+Problem+at+a+Time+%F0%9F%9A%80" />
 
 <br/>
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge)
-![Training](https://img.shields.io/badge/College-Placement%20Training-orange?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
+![Learning](https://img.shields.io/badge/Learning-In%20Progress-success?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-GitHub-black?style=for-the-badge&logo=github)
 
 </div>
 
 ---
 
-## 👨‍💻 About This Repository
+## 👨‍💻 About
 
-Welcome to my Python Placement Training repository!
+A collection of Python programming problems and solutions practiced during my college placement training.
 
-This repository contains my Python programming practice problems and solutions completed during placement training at college.
+This repository documents my coding journey, starting with fundamental concepts and gradually progressing towards advanced problem-solving.
 
-The main goal is to strengthen my programming fundamentals, improve logical thinking, and develop problem-solving skills.
+**My goal:** Strengthen programming fundamentals, improve logical thinking, and prepare for technical placement assessments.
 
-## 📚 Topics Covered
+## 📚 Problem Index
 
-| No. | Topic | Status |
-|:---:|---|:---:|
-| 01 | Input and Output Practice | ✅ |
-| 02 | Progressive Float Execution | ✅ |
-| 03 | Sum, Difference, Product, Division and Modulo | ✅ |
-| 04 | ASCII | ✅ |
-| 05 | Update Counter | ✅ |
-| 06 | Odd or Even | ✅ |
-| 07 | Greatest Among Three Numbers | ✅ |
-| 08 | Character Digit to Integer | ✅ |
-| 09 | Personalized Greeting | ✅ |
-| 10 | Calculate Total and Average Marks | ✅ |
-| 11 | Shape Area Calculation | ✅ |
-| 12 | Shape Perimeter Calculation | ✅ |
-| 13 | Handling Mixed Inputs | ✅ |
+All solved problems are organized in the dedicated problem index.
 
-## 🛠️ Technologies Used
+👉 **[Explore All Problems →](PROBLEMS.md)**
+
+## 🛠️ Tech Stack
 
 - Python 3
-- Git
-- GitHub
-- VS Code
+- Visual Studio Code
+- Git & GitHub
 
-## 🎯 Learning Objectives
-
-- Understand Python fundamentals.
-- Improve logical and analytical thinking.
-- Practice input and output operations.
-- Work with operators and conditional statements.
-- Develop problem-solving abilities.
-- Prepare for technical placement assessments.
-
-## 📈 My Learning Journey
-
-Every problem is a step towards becoming a better programmer!
+## 🎯 Learning Approach
 
 ```text
-Learn → Practice → Debug → Improve → Repeat
+Understand → Code → Test → Debug → Improve
 ```
+
+## 🚀 Progress
+
+This repository is continuously updated as I solve new problems during my placement training.
+
+New concepts, new challenges, and better solutions — one commit at a time!
 
 ---
 
 <div align="center">
 
-### 💡 Code. Learn. Practice. Repeat.
-
 **Maintained by Sanjai V**
 
-⭐ If you find this repository useful, feel free to star it!
+*Keep Learning. Keep Building. Keep Growing.* 💙
 
 </div>
