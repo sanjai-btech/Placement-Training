@@ -1,0 +1,13 @@
+n = int(input())
+temp = abs(n)
+reverse = 0
+
+while temp > 0:
+    remainder = temp % 10
+    reverse = reverse * 10 + remainder
+    temp //= 10
+
+if n < 0:
+    reverse = -reverse
+
+print(reverse)
