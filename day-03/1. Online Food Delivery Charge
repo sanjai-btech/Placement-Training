@@ -1,0 +1,13 @@
+amnt = int(input())
+
+if amnt >= 1000:
+    charge = 0
+elif amnt >= 500:
+    charge = 30
+elif amnt >= 200:
+    charge = 50
+else:
+    charge = 80
+
+print("Delivery Charge: Rs.", charge)
+print("Total Amount: Rs.", amnt + charge)
