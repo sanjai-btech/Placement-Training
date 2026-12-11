@@ -1,0 +1,15 @@
+n = int(input())
+a = list(map(int, input().split()))
+largest = a[0]
+second = None
+for i in a:
+    if i > largest:
+        second = largest
+        largest = i
+    elif i < largest:
+        if second == None or i > second:
+            second = i
+if second == None:
+    print("NONE")
+else:
+    print(second)
