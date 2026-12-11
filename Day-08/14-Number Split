@@ -1,0 +1,11 @@
+n = int(input())
+li = list(map(int, input().split()))
+pos = []
+neg = []
+for i in li:
+    if i > 0:
+        pos.append(i)
+    elif i < 0:
+        neg.append(i)
+print(*pos)
+print(*neg)
