@@ -1,0 +1,8 @@
+row_size,col_size=map(int,input().split())
+two_d_list=[]
+for row in range(0,row_size):
+  one_D_list=list(map(int,input().split()))
+  two_d_list.append(one_D_list)
+  
+for row in two_d_list:
+  print(*row)
