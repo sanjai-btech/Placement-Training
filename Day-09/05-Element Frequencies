@@ -1,0 +1,9 @@
+n = int(input())
+li = list(map(int, input().split()))
+res = []
+for i in li:
+    if i not in res:
+        count = li.count(i)
+        res.append(i)
+        print(i, "-", count, "times")
+        
