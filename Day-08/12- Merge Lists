@@ -1,0 +1,5 @@
+n,m=map(int,input().split())
+li_n=list(map(int,input().split())) if n>0 else []
+li_m=list(map(int,input().split())) if m>0 else []
+g=li_n+li_m
+print(*g)
