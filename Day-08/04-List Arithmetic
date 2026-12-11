@@ -1,0 +1,8 @@
+a = list(map(int, input().split()))
+s = 0
+p = 1
+for i in a:
+    s = s + i
+    p = p * i
+print(s)
+print(p)
