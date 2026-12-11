@@ -1,0 +1,11 @@
+n = int(input())
+a = list(map(int, input().split()))
+op = input().split()
+if op[0] == 'D':
+    a.pop(int(op[1]))
+else:
+    a[int(op[1])] = int(op[2])
+if len(a) == 0:
+    print("EMPTY")
+else:
+    print(*a)
