@@ -1,0 +1,11 @@
+name = input()
+roll = input()
+dept = input()
+mark = input()
+
+t = (name, roll, dept, mark)
+
+print("Student Name:", t[0])
+print("Roll Number:", t[1])
+print("Department:", t[2])
+print("Mark:", t[3])
