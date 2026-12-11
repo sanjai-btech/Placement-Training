@@ -1,0 +1,9 @@
+s=int(input())
+li=[]
+for i in range(0,s):
+  x=int(input())
+  li.append(x)
+  
+t=int(input())
+print(li[t])
+  
