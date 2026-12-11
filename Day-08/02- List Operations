@@ -1,0 +1,13 @@
+n = int(input())
+a = list(map(int, input().split()))
+
+x = int(input())
+a.append(x)
+
+v, p = map(int, input().split())
+a.insert(p, v)
+
+r = int(input())
+a.remove(r)
+
+print(*a)
